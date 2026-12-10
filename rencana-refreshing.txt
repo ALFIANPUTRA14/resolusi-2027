@@ -1,6 +1,2 @@
 pantai
-gunung
-candi borobudur
-sego teri
-sego tempe
-sego jangan
+gunung 3726 mdpl
