@@ -1,4 +1,2 @@
 pantai
-gunung
-candi borobudur
-sego teri
+gunung 3726 mdpl
